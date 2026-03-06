@@ -1,0 +1,3 @@
+[submodule "External/Specter"]
+	path = External/Specter
+	url = https://github.com/rjmholt/Specter
