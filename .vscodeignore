@@ -10,3 +10,4 @@ Specter-vscode.slnx
 src/
 External/
 .vscode/
+!dist/
