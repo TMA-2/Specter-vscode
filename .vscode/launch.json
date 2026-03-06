@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch Extension",
+      "type": "extensionHost",
+      "request": "launch",
+      "args": ["--extensionDevelopmentPath=${workspaceFolder}", "--profile=debug-specter", "--install-extension=ms-vscode.powershell"],
+      "smartStep": true,
+      "sourceMaps": true,
+      "preLaunchTask": "npm: build"
+    }
+  ]
+}

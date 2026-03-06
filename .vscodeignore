@@ -1,0 +1,12 @@
+**/*.ts
+**/*.map
+.git
+.gitignore
+.gitmodules
+node_modules/
+pnpm-lock.yaml
+rolldown.config.ts
+Specter-vscode.slnx
+src/
+External/
+.vscode/

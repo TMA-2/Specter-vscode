@@ -1,0 +1,48 @@
+{
+  "name": "justingrote.specter-vscode",
+  "version": "0.0.1",
+  "description": "PowerShell Language Server Protocol support for VS Code",
+  "main": "dist/extension.js",
+  "keywords": [
+    "powershell",
+    "lsp",
+    "language-server"
+  ],
+  "author": "Justin Grote",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rjmholt/Specter.git"
+  },
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "activationEvents": [
+    "onLanguage:powershell"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "powershell",
+        "extensions": [
+          ".ps1",
+          ".psd1",
+          ".psm1"
+        ]
+      }
+    ]
+  },
+  "scripts": {
+    "build": "rolldown -c",
+    "watch": "rolldown -w -c"
+  },
+  "packageManager": "pnpm@10.30.3",
+  "dependencies": {
+    "vscode-languageclient": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.13",
+    "@types/vscode": "^1.109.0",
+    "rolldown": "1.0.0-rc.7"
+  }
+}
