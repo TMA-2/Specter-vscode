@@ -2,7 +2,7 @@
   "name": "specter-vscode",
   "publisher": "justingrote",
   "version": "0.0.1",
-  "description": "PowerShell Language Server Protocol support for VS Code",
+  "description": "Super Fast PowerShell Script Analysis",
   "type": "module",
   "main": "dist/extension.mjs",
   "keywords": [

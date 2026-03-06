@@ -1,10 +1,10 @@
 # Specter VSCode Extension
 
-This VS Code extension provides Language Server Protocol (LSP) support for PowerShell using the Specter language server.
+This VS Code extension provides PowerShell Script Analysis using Specter
 
 ## Features
 
-- Full PowerShell language support via LSP
+- Full PowerShell language support via Specter LSP
 - Real-time diagnostics and code analysis
 - IntelliSense and code completion
 - Navigation and refactoring support
