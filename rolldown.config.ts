@@ -5,8 +5,9 @@ export default defineConfig({
   external: ["vscode"],
   platform: "node",
   output: {
-    file: "dist/extension.js",
-    format: "cjs",
+    file: "dist/extension.mjs",
+    format: "esm",
+    minify: true,
     sourcemap: true,
   },
 });

@@ -1,8 +1,10 @@
 {
-  "name": "justingrote.specter-vscode",
+  "name": "specter-vscode",
+  "publisher": "justingrote",
   "version": "0.0.1",
   "description": "PowerShell Language Server Protocol support for VS Code",
-  "main": "dist/extension.js",
+  "type": "module",
+  "main": "dist/extension.mjs",
   "keywords": [
     "powershell",
     "lsp",
@@ -12,10 +14,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/rjmholt/Specter.git"
+    "url": "https://github.com/justingrote/Specter-vscode.git"
   },
   "engines": {
-    "vscode": "^1.75.0"
+    "vscode": "^1.109.0"
   },
   "activationEvents": [
     "onLanguage:powershell"
@@ -34,7 +36,9 @@
   },
   "scripts": {
     "build": "rolldown -c",
-    "watch": "rolldown -w -c"
+    "watch": "rolldown -w -c",
+    "package": "pnpm vsce package --no-dependencies --no-git-tag-version --no-update-package-json",
+    "vscode:prepublish": "pnpm build"
   },
   "packageManager": "pnpm@10.30.3",
   "dependencies": {
@@ -43,6 +47,7 @@
   "devDependencies": {
     "@types/node": "^22.19.13",
     "@types/vscode": "^1.109.0",
+    "@vscode/vsce": "^3.7.1",
     "rolldown": "1.0.0-rc.7"
   }
 }

@@ -483,3 +483,6 @@ $RECYCLE.BIN/
 
 # Ignore dist
 dist
+
+# Ignore vsix artifacts
+*.vsix
