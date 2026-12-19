@@ -48,17 +48,24 @@ export async function activate(context: vscode.ExtensionContext) {
 	const serverExecutable = path.join(context.extensionPath, 'dist', 'lspserver', 'Specter.Server.exe');
 	logger.debug(`Language server path: ${serverExecutable}`);
 
+	const configPath = vscode.workspace.getConfiguration('specter').get<string>('configPath');
+	const workspacePath = vscode.workspace.workspaceFolders?.[0].uri.fsPath ?? context.extensionPath;
+	const serverArgs = ['lsp'];
+	if (configPath) {
+		serverArgs.push('--config', path.isAbsolute(configPath) ? configPath : path.resolve(workspacePath, configPath));
+	}
+
 	const serverOptions: ServerOptions = {
 		run: {
 			command: serverExecutable,
-			args: ['lsp'],
+			args: serverArgs,
 			options: {
 				shell: false
 			}
 		},
 		debug: {
 			command: serverExecutable,
-			args: ['lsp'],
+			args: serverArgs,
 			options: {
 				shell: false,
 				detached: false

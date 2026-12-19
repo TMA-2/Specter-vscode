@@ -38,6 +38,14 @@ The extension:
 3. Communicates with the server via stdin/stdout
 4. Provides diagnostics, completions, and other LSP features
 
+## Configuration
+
+Set `specter.configPath` in VS Code settings to pass a Specter settings file to
+the language server on startup. The file can be JSON or PowerShell data format
+(`.psd1`). Relative paths resolve from the first workspace folder, or from the
+extension folder when no workspace is open. Leave the setting empty to use
+Specter's default settings.
+
 ## Development
 
 - Run `pnpm build` to compile the extension

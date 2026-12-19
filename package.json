@@ -23,6 +23,16 @@
     "onLanguage:powershell"
   ],
   "contributes": {
+    "configuration": {
+      "title": "PowerShell Specter",
+      "properties": {
+        "specter.configPath": {
+          "type": "string",
+          "default": "",
+          "description": "Path to a Specter settings file (.json or .psd1). Relative paths are resolved from the first workspace folder."
+        }
+      }
+    },
     "languages": [
       {
         "id": "powershell",
@@ -42,6 +52,7 @@
   },
   "packageManager": "pnpm@10.30.3",
   "dependencies": {
+    "vscode": "^1.1.37",
     "vscode-languageclient": "^9.0.1"
   },
   "devDependencies": {
